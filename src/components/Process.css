@@ -1,0 +1,394 @@
+/* =========================================
+   PROCESS SECTION
+========================================= */
+
+.process-section {
+  position: relative;
+
+  padding: 140px 0;
+
+  background: #050505;
+
+  color: #ffffff;
+
+  overflow: hidden;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.process-container {
+  width: min(1200px, calc(100% - 48px));
+
+  margin: 0 auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.process-header {
+  display: grid;
+
+  grid-template-columns:
+    1fr
+    1fr;
+
+  gap: 60px;
+
+  align-items: end;
+
+  margin-bottom: 90px;
+}
+
+.process-label {
+  align-self: start;
+
+  color: #9cff57;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.process-title {
+  margin: 0;
+
+  font-family: "Manrope", "Inter", sans-serif;
+
+  font-size: clamp(60px, 8vw, 105px);
+
+  line-height: 0.88;
+
+  letter-spacing: -5px;
+
+  font-weight: 600;
+}
+
+.process-title span {
+  color: #555;
+}
+
+.process-description {
+  max-width: 420px;
+
+  margin: 0;
+
+  color: #777;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+/* =========================================
+   PROCESS LIST
+========================================= */
+
+.process-list {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* =========================================
+   PROCESS CARD
+========================================= */
+
+.process-card {
+  display: grid;
+
+  grid-template-columns:
+    100px
+    1fr
+    60px;
+
+  gap: 30px;
+
+  align-items: center;
+
+  padding: 35px 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+  transition:
+    padding-left 0.4s ease,
+    padding-right 0.4s ease,
+    background 0.4s ease;
+}
+
+.process-card:hover {
+  padding-left: 20px;
+
+  padding-right: 20px;
+
+  background: rgba(156, 255, 87, 0.025);
+}
+
+/* =========================================
+   NUMBER
+========================================= */
+
+.process-number {
+  color: #555;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.process-content h3 {
+  margin: 0 0 10px;
+
+  font-size: 22px;
+
+  font-weight: 500;
+
+  letter-spacing: -0.5px;
+
+  transition: color 0.3s ease;
+}
+
+.process-card:hover .process-content h3 {
+  color: #9cff57;
+}
+
+.process-content p {
+  max-width: 600px;
+
+  margin: 0;
+
+  color: #666;
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+/* =========================================
+   ARROW
+========================================= */
+
+.process-arrow {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  border-radius: 50%;
+
+  color: #777;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.process-card:hover .process-arrow {
+  background: #9cff57;
+
+  color: #050505;
+
+  transform: rotate(45deg);
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.process-cta {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 40px;
+
+  margin-top: 100px;
+
+  padding: 50px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 20px;
+
+  background: radial-gradient(
+    circle at 90% 20%,
+    rgba(156, 255, 87, 0.08),
+    transparent 35%
+  );
+}
+
+.process-cta span {
+  display: block;
+
+  margin-bottom: 12px;
+
+  color: #555;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+}
+
+.process-cta h3 {
+  margin: 0;
+
+  font-family: "Manrope", "Inter", sans-serif;
+
+  font-size: 34px;
+
+  line-height: 1;
+
+  letter-spacing: -1.5px;
+
+  font-weight: 500;
+}
+
+.process-cta > a {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  flex-shrink: 0;
+
+  padding: 7px 7px 7px 20px;
+
+  border-radius: 50px;
+
+  background: #ffffff;
+
+  color: #050505;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: 1px;
+
+  text-decoration: none;
+
+  transition: background 0.3s ease;
+}
+
+.process-cta > a:hover {
+  background: #9cff57;
+}
+
+.process-cta > a span {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin: 0;
+
+  border-radius: 50%;
+
+  background: #050505;
+
+  color: #ffffff;
+
+  transition: transform 0.3s ease;
+}
+
+.process-cta > a:hover span {
+  transform: rotate(45deg);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 800px) {
+  .process-header {
+    grid-template-columns: 1fr;
+
+    gap: 25px;
+
+    margin-bottom: 60px;
+  }
+
+  .process-description {
+    max-width: 500px;
+  }
+
+  .process-cta {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .process-section {
+    padding: 100px 0;
+  }
+
+  .process-container {
+    width: calc(100% - 32px);
+  }
+
+  .process-title {
+    font-size: clamp(55px, 15vw, 75px);
+
+    letter-spacing: -4px;
+  }
+
+  .process-card {
+    grid-template-columns:
+      40px
+      1fr;
+
+    gap: 15px;
+
+    padding: 28px 0;
+  }
+
+  .process-arrow {
+    display: none;
+  }
+
+  .process-content h3 {
+    font-size: 18px;
+  }
+
+  .process-content p {
+    font-size: 11px;
+  }
+
+  .process-cta {
+    margin-top: 60px;
+
+    padding: 30px 24px;
+  }
+
+  .process-cta h3 {
+    font-size: 27px;
+  }
+}
