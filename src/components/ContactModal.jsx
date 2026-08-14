@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, CheckCircle2, X } from "lucide-react";
 
-import "./ContactModal.css";
+import "./Contactmodal.css";
 
 function ContactModal({ isOpen, onClose }) {
   const [form, setForm] = useState({
